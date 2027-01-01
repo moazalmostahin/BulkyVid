@@ -1,8 +1,9 @@
 <div align="center">
   
 <p align="center">
-  <img src="[https://i.ibb.co/NdcX02sV/logo.png](https://ibb.co.com/zhpMBTCR)" width="140"/>
+  <img src="[https://i.ibb.co/NdcX02sV/logo.png]" width="140"/>
 </p>
+
 # BulkyVid
 
 **CPU-first, zero-VRAM bulk YouTube code-to-video engine powered by local & remote GGUF models.**
