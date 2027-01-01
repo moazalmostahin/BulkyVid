@@ -1,6 +1,6 @@
 <div align="center">
   
-![BulkyVid logo](docs/BulkyVid.png)
+<img src="docs/BulkyVid.png" alt="BulkyVid logo" width="200">
 
 # BulkyVid
 
