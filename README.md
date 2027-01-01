@@ -1,7 +1,7 @@
 <div align="center">
   
 <p align="center">
-  <img src="https://i.ibb.co/NdcX02sV/logo.png" width="140"/>
+  <img src="https://i.ibb.co/NdcX02sV/logo.png" width="200"/>
 </p>
 
 # BulkyVid
