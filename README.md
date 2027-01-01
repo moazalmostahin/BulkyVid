@@ -19,6 +19,69 @@
 
 ---
 
+## 🖥️ Studio Demo & Screenshots
+
+A complete click-through of the **BulkyVid / YT Bulk Studio** local web studio — paste a batch of topics, tune format, voice and visuals, watch renders stream through the queue, preview the finished MP4 in-app, and manage local GGUF engines. Everything shown runs **fully on CPU** (Windows · i7-11700 8C/16T · 16 GB RAM · Qwen2.5-7B-Instruct Q4_K_M).
+
+[![YT Bulk Studio — 24-second animated walkthrough](docs/demo/bulkyvid-gui-tour.gif)](docs/demo/bulkyvid-gui-tour.mp4)
+
+<p align="center">
+  <a href="docs/demo/bulkyvid-gui-tour.mp4"><strong>▶ Watch the full 102-second HD screen recording (1920×1080 · MP4 · 9.8 MB)</strong></a>
+</p>
+
+> The GIF above is a compressed 24-second preview — click it (or the link) for the full 102 s tour: **Dashboard → Studio → Render Queue → in-app video preview → Scenes / Script → Engines → Settings**.
+
+### 📊 Dashboard — hardware-aware overview, queue stats and setup checklist
+
+![BulkyVid Studio dashboard](docs/screenshots/dashboard.png)
+
+### ✍️ Studio — 1–50 topics per batch, format / duration / style, voices, themes and LLM routing
+
+![Studio batch composer](docs/screenshots/studio.png)
+
+### 🗂️ Render queue — live status, filters, retries and one-click MP4 / thumbnail / script
+
+![Render queue with finished videos](docs/screenshots/queue.png)
+
+### 🎬 Job details — preview the rendered Short, inspect metadata and download every asset
+
+![Job detail modal with in-app video preview](docs/screenshots/job-detail.png)
+
+### ⚙️ Engines — auto-configured llama.cpp runtime, GGUF model catalog and hosted endpoints
+
+![Engines and hardware auto-configuration](docs/screenshots/engines.png)
+
+### 🛠️ Settings — studio defaults, CPU rendering / performance tuning and YouTube OAuth
+
+![Settings page](docs/screenshots/settings.png)
+
+<details>
+<summary><strong>📸 More screens — scene breakdown, engine logs, GGUF catalog &amp; YouTube setup</strong></summary>
+
+<br/>
+
+**Scene-by-scene breakdown** — narration, captions, motion type and render engine per scene:
+
+![Scenes tab with narration and captions](docs/screenshots/job-scenes.png)
+
+**Local GGUF engine** — llama-server health, PID / port, launch arguments and live logs:
+
+![Local engine status and logs](docs/screenshots/engines-local.png)
+
+**GGUF model catalog** — curated Qwen2.5 tiers, custom local files and direct Hugging Face / URL downloads:
+
+![GGUF model catalog and custom download](docs/screenshots/engines-models.png)
+
+**YouTube publishing** — OAuth client, default privacy, category, tags and made-for-kids flag:
+
+![YouTube publishing settings](docs/screenshots/settings-youtube.png)
+
+</details>
+
+> 🧩 **About these screens:** they show **YT Bulk Studio**, the optional local web app — the Node.js reference implementation of this pipeline, maintained in the separate `yt-bulk-studio/` project. The Python engine documented below is operated through the `ytgen` CLI and the FastAPI control plane.
+
+---
+
 ## ⚡ Why BulkyVid?
 
 Traditional AI video pipelines synthesize frames pixel-by-pixel using diffusion models — requiring 16–48 GB of GPU VRAM, producing blurry on-screen text and code, and stalling under bulk workloads.
