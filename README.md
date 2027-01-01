@@ -2,8 +2,6 @@
   
 <img src="docs/BulkyVid.png" alt="BulkyVid logo" width="200">
 
-# BulkyVid
-
 **CPU-first, zero-VRAM bulk YouTube code-to-video engine powered by local & remote GGUF models.**
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
