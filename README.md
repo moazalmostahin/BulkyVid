@@ -1,7 +1,7 @@
 <div align="center">
   
 <p align="center">
-  <img src="https://i.ibb.co.com/WWZhM47y/Bulky-Vid.png" width="200"/>
+  <a href="docs/BulkyVid.png">
 </p>
 
 # BulkyVid
