@@ -1,0 +1,201 @@
+{
+  "$schema": "ytgen-video-v1.json",
+  "metadata": {
+    "title": "Baby Shark Nursery Rhyme",
+    "description": "Kids educational content with animated shark character",
+    "duration": 30,
+    "format": "short",
+    "resolution": [1080, 1920],
+    "fps": 30,
+    "theme": "aurora",
+    "voice": "en_US-joe-medium",
+    "background_music": "assets/kids_music.mp3",
+    "music_volume": 0.08
+  },
+  "assets": {
+    "images": ["assets/ocean.png"],
+    "audio": ["assets/kids_music.mp3"],
+    "fonts": ["C:/Windows/Fonts/arial.ttf"],
+    "sprites": [
+      {
+        "id": "shark",
+        "file": "assets/shark_sprite.png",
+        "frame_w": 100,
+        "frame_h": 100,
+        "columns": 4,
+        "rows": 2,
+        "frame_count": 8
+      },
+      {
+        "id": "fish",
+        "file": "assets/fish_sprite.png",
+        "frame_w": 80,
+        "frame_h": 80,
+        "columns": 3,
+        "rows": 3,
+        "frame_count": 9
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "kind": "title_card",
+      "duration": 5,
+      "start": 0,
+      "narration": "Baby shark, doo doo doo doo doo doo",
+      "narration_duration": 5,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "gradient",
+          "colors": ["0x041512", "0x063b35", "0x0f766e", "0x155e75"],
+          "animate": "slow_pan"
+        },
+        {
+          "type": "text",
+          "content": "Baby Shark",
+          "font_size": 80,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "white",
+          "position": ["center", "center"],
+          "animate": "bounce",
+          "duration": 3
+        },
+        {
+          "type": "character",
+          "sprite": "shark",
+          "animation": "swim",
+          "position": [200, 400],
+          "scale": 1.5,
+          "loop": true,
+          "transform": [
+            { "time": 0.0, "x": 200, "y": 400, "scale": 1.0, "rotation": 0.0, "opacity": 1.0 },
+            { "time": 2.5, "x": 600, "y": 400, "scale": 1.2, "rotation": 0.0, "opacity": 1.0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "kind": "narration",
+      "duration": 10,
+      "start": 5,
+      "narration": "Doo doo doo doo doo doo, baby shark",
+      "narration_duration": 10,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "still_image",
+          "file": "assets/ocean.png",
+          "ken_burns": true
+        },
+        {
+          "type": "text",
+          "content": "Doo doo doo doo doo doo",
+          "font_size": 48,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#38bdf8",
+          "position": ["center", "80%"],
+          "animate": "kinetic_text",
+          "words_per_second": 3
+        },
+        {
+          "type": "character",
+          "sprite": "shark",
+          "animation": "swim",
+          "position": [400, 500],
+          "scale": 1.2,
+          "loop": true
+        },
+        {
+          "type": "character",
+          "sprite": "fish",
+          "animation": "swim",
+          "position": [800, 300],
+          "scale": 0.8,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "kind": "slide",
+      "duration": 10,
+      "start": 15,
+      "narration": "Mama shark, doo doo doo doo doo doo",
+      "narration_duration": 10,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "color",
+          "value": "0x1a1a2e"
+        },
+        {
+          "type": "text",
+          "content": "Mama Shark",
+          "font_size": 64,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "white",
+          "position": ["center", "30%"]
+        },
+        {
+          "type": "bullet_list",
+          "items": ["Big and strong", "Swims along", "Protects the baby"],
+          "position": ["center", "50%"],
+          "animate": "fade_in_sequence",
+          "item_duration": 2
+        },
+        {
+          "type": "character",
+          "sprite": "shark",
+          "animation": "swim",
+          "position": [100, 600],
+          "scale": 1.0,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "kind": "title_card",
+      "duration": 5,
+      "start": 25,
+      "narration": "Thanks for watching, subscribe for more",
+      "narration_duration": 5,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "gradient",
+          "colors": ["0x0a0a0a", "0x1a1a2e"]
+        },
+        {
+          "type": "text",
+          "content": "Thanks for watching",
+          "font_size": 56,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "white",
+          "position": ["center", "center"],
+          "animate": "fade_out"
+        },
+        {
+          "type": "text",
+          "content": "SUBSCRIBE",
+          "font_size": 48,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#38bdf8",
+          "position": ["center", "70%"],
+          "animate": "bounce"
+        }
+      ]
+    }
+  ],
+  "output": {
+    "format": "mp4",
+    "codec": "h264",
+    "crf": 20,
+    "preset": "veryfast",
+    "pix_fmt": "yuv420p",
+    "faststart": true
+  }
+}

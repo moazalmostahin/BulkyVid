@@ -1,0 +1,10 @@
+[package]
+name = "ytgen-planner"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ytgen-hw = { path = "../ytgen-hw" }
+ytgen-config = { path = "../ytgen-config" }
+thiserror = "1.0"
+tracing = "0.1"

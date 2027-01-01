@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ytgen-config",
+    "crates/ytgen-hw",
+    "crates/ytgen-planner",
+    "crates/ytgen-model",
+    "crates/ytgen-scene",
+    "crates/ytgen-animate",
+    "crates/ytgen-render",
+    "crates/ytgen-schedule",
+    "crates/ytgen-cli",
+]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,24 @@
+[package]
+name = "ytgen-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ytgen"
+path = "src/main.rs"
+
+[dependencies]
+ytgen-config = { path = "../ytgen-config" }
+ytgen-hw = { path = "../ytgen-hw" }
+ytgen-planner = { path = "../ytgen-planner" }
+ytgen-model = { path = "../ytgen-model" }
+ytgen-scene = { path = "../ytgen-scene" }
+ytgen-render = { path = "../ytgen-render" }
+ytgen-schedule = { path = "../ytgen-schedule" }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1"
+tokio = { version = "1", features = ["full"] }

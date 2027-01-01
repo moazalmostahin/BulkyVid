@@ -1,0 +1,172 @@
+{
+  "$schema": "ytgen-video-v1.json",
+  "metadata": {
+    "title": "Stick Figure vs Cursor",
+    "description": "Animator vs. Animation style action scene",
+    "duration": 30,
+    "format": "short",
+    "resolution": [1280, 720],
+    "fps": 30,
+    "theme": "midnight",
+    "voice": "en_US-ryan-high",
+    "background_music": "assets/action_music.mp3",
+    "music_volume": 0.15
+  },
+  "assets": {
+    "images": ["assets/desktop.png"],
+    "audio": ["assets/action_music.mp3"],
+    "fonts": ["C:/Windows/Fonts/arial.ttf"],
+    "sprites": [
+      {
+        "id": "stick",
+        "file": "assets/stick_sprite.png",
+        "frame_w": 60,
+        "frame_h": 120,
+        "columns": 4,
+        "rows": 3,
+        "frame_count": 12
+      },
+      {
+        "id": "cursor",
+        "file": "assets/cursor_sprite.png",
+        "frame_w": 30,
+        "frame_h": 30,
+        "columns": 2,
+        "rows": 2,
+        "frame_count": 4
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "kind": "title_card",
+      "duration": 5,
+      "start": 0,
+      "narration": "Stick figure battles the cursor",
+      "narration_duration": 5,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "color",
+          "value": "0x0a0a0a",
+          "animate": "none"
+        },
+        {
+          "type": "text",
+          "content": "STICK FIGURE vs CURSOR",
+          "font_size": 56,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#fbbf24",
+          "position": ["center", "center"],
+          "animate": "slide_in_left",
+          "duration": 3
+        },
+        {
+          "type": "character",
+          "sprite": "stick",
+          "animation": "idle",
+          "position": [100, 300],
+          "scale": 1.0,
+          "loop": true,
+          "transform": [
+            { "time": 0.0, "x": 100, "y": 300, "scale": 1.0, "rotation": 0.0, "opacity": 1.0 },
+            { "time": 2.5, "x": 200, "y": 300, "scale": 1.0, "rotation": 0.0, "opacity": 1.0 }
+          ]
+        },
+        {
+          "type": "character",
+          "sprite": "cursor",
+          "animation": "click",
+          "position": [400, 200],
+          "scale": 1.0,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "kind": "narration",
+      "duration": 15,
+      "start": 5,
+      "narration": "The stick figure dodges every click",
+      "narration_duration": 15,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "still_image",
+          "file": "assets/desktop.png",
+          "ken_burns": true
+        },
+        {
+          "type": "text",
+          "content": "DODGE!",
+          "font_size": 64,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#ef4444",
+          "position": ["center", "center"],
+          "animate": "bounce",
+          "duration": 2
+        },
+        {
+          "type": "character",
+          "sprite": "stick",
+          "animation": "run",
+          "position": [300, 350],
+          "scale": 1.2,
+          "loop": true,
+          "transform": [
+            { "time": 5.0, "x": 300, "y": 350, "scale": 1.2, "rotation": 0.0, "opacity": 1.0 },
+            { "time": 10.0, "x": 700, "y": 350, "scale": 1.2, "rotation": 0.0, "opacity": 1.0 },
+            { "time": 15.0, "x": 100, "y": 350, "scale": 1.2, "rotation": 0.0, "opacity": 1.0 }
+          ]
+        },
+        {
+          "type": "character",
+          "sprite": "cursor",
+          "animation": "chase",
+          "position": [200, 200],
+          "scale": 1.0,
+          "loop": true,
+          "transform": [
+            { "time": 5.0, "x": 200, "y": 200, "scale": 1.0, "rotation": 0.0, "opacity": 1.0 },
+            { "time": 10.0, "x": 600, "y": 200, "scale": 1.0, "rotation": 0.0, "opacity": 1.0 },
+            { "time": 15.0, "x": 150, "y": 200, "scale": 1.0, "rotation": 0.0, "opacity": 1.0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "kind": "title_card",
+      "duration": 10,
+      "start": 20,
+      "narration": "To be continued",
+      "narration_duration": 5,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "gradient",
+          "colors": ["0x000000", "0x1a1a2e"]
+        },
+        {
+          "type": "text",
+          "content": "TO BE CONTINUED",
+          "font_size": 64,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#fbbf24",
+          "position": ["center", "center"],
+          "animate": "fade_out"
+        }
+      ]
+    }
+  ],
+  "output": {
+    "format": "mp4",
+    "codec": "h264",
+    "crf": 20,
+    "preset": "veryfast",
+    "pix_fmt": "yuv420p",
+    "faststart": true
+  }
+}

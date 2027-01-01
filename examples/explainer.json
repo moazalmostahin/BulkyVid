@@ -1,0 +1,165 @@
+{
+  "$schema": "ytgen-video-v1.json",
+  "metadata": {
+    "title": "How Quantum Computing Works",
+    "description": "Educational explainer with bullet points",
+    "duration": 45,
+    "format": "short",
+    "resolution": [1280, 720],
+    "fps": 30,
+    "theme": "midnight",
+    "voice": "en_US-ryan-high",
+    "background_music": "assets/ambient.mp3",
+    "music_volume": 0.06
+  },
+  "assets": {
+    "images": ["assets/quantum_bg.png"],
+    "audio": ["assets/ambient.mp3"],
+    "fonts": ["C:/Windows/Fonts/arial.ttf"],
+    "sprites": []
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "kind": "title_card",
+      "duration": 5,
+      "start": 0,
+      "narration": "How quantum computing works in five minutes",
+      "narration_duration": 5,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "gradient",
+          "colors": ["0x0f172a", "0x1e293b", "0x334155"],
+          "animate": "slow_pan"
+        },
+        {
+          "type": "text",
+          "content": "Quantum Computing",
+          "font_size": 64,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "white",
+          "position": ["center", "center"],
+          "animate": "fade_in",
+          "duration": 3
+        },
+        {
+          "type": "text",
+          "content": "In 5 Minutes",
+          "font_size": 40,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#38bdf8",
+          "position": ["center", "60%"],
+          "animate": "fade_in",
+          "duration": 2
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "kind": "slide",
+      "duration": 15,
+      "start": 5,
+      "narration": "Classical computers use bits that are either zero or one",
+      "narration_duration": 15,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "still_image",
+          "file": "assets/quantum_bg.png",
+          "ken_burns": true
+        },
+        {
+          "type": "text",
+          "content": "Classical Bits",
+          "font_size": 56,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "white",
+          "position": ["center", "20%"],
+          "animate": "fade_in",
+          "duration": 2
+        },
+        {
+          "type": "bullet_list",
+          "items": ["0 or 1", "On or off", "True or false"],
+          "position": ["center", "40%"],
+          "animate": "fade_in_sequence",
+          "item_duration": 3
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "kind": "slide",
+      "duration": 15,
+      "start": 20,
+      "narration": "Qubits can be zero, one, or both at once",
+      "narration_duration": 15,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "color",
+          "value": "0x0f172a"
+        },
+        {
+          "type": "text",
+          "content": "Qubits",
+          "font_size": 56,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#fbbf24",
+          "position": ["center", "20%"],
+          "animate": "fade_in",
+          "duration": 2
+        },
+        {
+          "type": "bullet_list",
+          "items": ["0 AND 1", "Superposition", "Entanglement"],
+          "position": ["center", "40%"],
+          "animate": "fade_in_sequence",
+          "item_duration": 3
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "kind": "title_card",
+      "duration": 5,
+      "start": 35,
+      "narration": "Thanks for watching, subscribe for more",
+      "narration_duration": 5,
+      "elements": [
+        {
+          "type": "background",
+          "kind": "gradient",
+          "colors": ["0x0f172a", "0x1e293b"]
+        },
+        {
+          "type": "text",
+          "content": "Thanks for watching",
+          "font_size": 56,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "white",
+          "position": ["center", "center"],
+          "animate": "fade_out"
+        },
+        {
+          "type": "text",
+          "content": "SUBSCRIBE",
+          "font_size": 48,
+          "font": "C:/Windows/Fonts/arial.ttf",
+          "color": "#fbbf24",
+          "position": ["center", "70%"],
+          "animate": "bounce"
+        }
+      ]
+    }
+  ],
+  "output": {
+    "format": "mp4",
+    "codec": "h264",
+    "crf": 20,
+    "preset": "veryfast",
+    "pix_fmt": "yuv420p",
+    "faststart": true
+  }
+}

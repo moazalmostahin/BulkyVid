@@ -1,0 +1,15 @@
+[package]
+name = "ytgen-model"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ytgen-config = { path = "../ytgen-config" }
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+tokio = { version = "1", features = ["fs", "macros", "rt", "time"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1.0"
+tracing = "0.1"
+sha2 = "0.10"
+futures-util = "0.3"
