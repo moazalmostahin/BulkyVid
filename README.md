@@ -1,8 +1,6 @@
 <div align="center">
   
-<p align="center">
-  <a href="docs/BulkyVid.png">
-</p>
+![BulkyVid logo](docs/BulkyVid.png)
 
 # BulkyVid
 
